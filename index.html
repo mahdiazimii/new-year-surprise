@@ -235,7 +235,7 @@ let waiting;
 $("open").onclick = () => {
   if (!unlocked()) {
     const b = $("open");
-    b.textContent = "Wait Qnadolak";
+    b.textContent = "Wait Qandolak";
     b.classList.remove("shake"); void b.offsetWidth; b.classList.add("shake");
     clearTimeout(waiting);
     waiting = setTimeout(() => b.textContent = unlocked() ? "Open your letter" : "Peek inside 👀", 2000);
